@@ -1,6 +1,6 @@
 /* Self-hosted variable fonts (latin) + metric-matched fallbacks to minimise layout shift */
-@font-face{font-family:'Manrope','Manrope-fb',sans-serif;font-style:normal;font-weight:400 800;font-display:swap;src:url('fonts/manrope-var-latin.woff2') format('woff2')}
-@font-face{font-family:'Inter','Inter-fb',sans-serif;font-style:normal;font-weight:400 600;font-display:swap;src:url('fonts/inter-var-latin.woff2') format('woff2')}
+@font-face{font-family:'Manrope','Manrope-fb',sans-serif;font-style:normal;font-weight:400 800;font-display:optional;src:url('fonts/manrope-var-latin.woff2') format('woff2')}
+@font-face{font-family:'Inter','Inter-fb',sans-serif;font-style:normal;font-weight:400 600;font-display:optional;src:url('fonts/inter-var-latin.woff2') format('woff2')}
 @font-face{font-family:'Manrope-fb';src:local('Arial');size-adjust:104%;ascent-override:105%;descent-override:29%;line-gap-override:0%}
 @font-face{font-family:'Inter-fb';src:local('Arial');size-adjust:107%;ascent-override:90%;descent-override:22%;line-gap-override:0%}
 /* Jaipur Tissues — Seal King | Red brand on charcoal/silver design system */
