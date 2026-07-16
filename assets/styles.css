@@ -130,7 +130,7 @@ section.block.tight{padding:64px 0}
 .proc{background:var(--bg-soft)}
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:42px}
 .step{position:relative;padding-top:8px}
-.step .num{font-family:'Manrope','Manrope-fb',sans-serif;font-weight:800;font-size:40px;color:var(--char);opacity:.5;line-height:1}
+.step .num{font-family:'Manrope','Manrope-fb',sans-serif;font-weight:800;font-size:40px;color:var(--char);opacity:.65;line-height:1}
 .step h3{font-size:18px;margin:8px 0 6px}
 .step p{color:var(--muted);font-size:14.5px}
 
