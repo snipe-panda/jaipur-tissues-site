@@ -16,7 +16,7 @@ img{max-width:100%;display:block}
 .ti{line-height:1;vertical-align:-2px}
 .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
 .accent{color:var(--pop)}
-.eyebrow{font-family:'Manrope';text-transform:uppercase;letter-spacing:.16em;font-size:12px;font-weight:700;color:var(--steel)}
+.eyebrow{font-family:'Manrope';text-transform:uppercase;letter-spacing:.16em;font-size:12px;font-weight:700;color:var(--muted)}
 .btn{display:inline-flex;align-items:center;gap:8px;font-family:'Manrope';font-weight:700;font-size:15px;padding:14px 24px;border-radius:10px;transition:.2s;cursor:pointer;border:2px solid transparent}
 .btn i{font-size:18px}
 .btn-primary{background:var(--pop);color:#fff}
@@ -110,7 +110,7 @@ section.block.tight{padding:64px 0}
 .ind{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:24px 18px;transition:.2s;text-align:center}
 .ind:hover{background:rgba(255,255,255,.1);border-color:var(--steel)}
 .ind .ic{font-size:27px;margin-bottom:12px;color:#cdd4da}
-.ind h4{color:#fff;font-size:15.5px}
+.ind h3{color:#fff;font-size:15.5px}
 .ind-wrap .sec-head h2{color:#fff}
 .ind-wrap .sec-head p{color:#aebccb}
 
@@ -198,7 +198,7 @@ section.block.tight{padding:64px 0}
 /* Footer */
 footer.site{background:var(--char-2);color:#c4ccd4;padding:64px 0 28px}
 .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:40px}
-footer.site h4{color:#fff;font-size:15px;text-transform:uppercase;letter-spacing:.1em;margin-bottom:18px}
+footer.site h3{color:#fff;font-size:15px;text-transform:uppercase;letter-spacing:.1em;margin-bottom:18px}
 footer.site ul{list-style:none}
 footer.site li{margin-bottom:10px;font-size:14.5px}
 footer.site a:hover{color:#fff}
