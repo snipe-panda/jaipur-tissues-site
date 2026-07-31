@@ -1,0 +1,34 @@
+Options -Indexes
+RewriteEngine On
+RewriteRule ^catalogue/?$ https://jaipurtissues.com/catalogue.html [R=301,L,NE]
+RewriteRule ^about-us/?$ https://jaipurtissues.com/about.html [R=301,L,NE]
+RewriteRule ^career/?$ https://jaipurtissues.com/careers.html [R=301,L,NE]
+RewriteRule ^our-products/?$ https://jaipurtissues.com/products.html [R=301,L,NE]
+RewriteRule ^contact-us/?$ https://jaipurtissues.com/contact.html [R=301,L,NE]
+RewriteRule ^shop/?$ https://jaipurtissues.com/products.html [R=301,L,NE]
+RewriteRule ^product/floor-marking-tape/?$ https://jaipurtissues.com/floor-caution-tape.html [R=301,L,NE]
+RewriteRule ^product/bopp-transparent-tapes/?$ https://jaipurtissues.com/transparent-tape.html [R=301,L,NE]
+RewriteRule ^product/masking-tape/?$ https://jaipurtissues.com/products.html#masking-tape [R=301,L,NE]
+RewriteRule ^product/double-side-tape/?$ https://jaipurtissues.com/products.html#double-side-tape [R=301,L,NE]
+RewriteRule ^product/tissue-tape/?$ https://jaipurtissues.com/products.html#tissue-tape [R=301,L,NE]
+RewriteRule ^product/foam-tape/?$ https://jaipurtissues.com/products.html#foam-tape [R=301,L,NE]
+RewriteRule ^product/jumbo-rolls/?$ https://jaipurtissues.com/products.html#jumbo-rolls [R=301,L,NE]
+RewriteRule ^product/coloured-tape/?$ https://jaipurtissues.com/products.html#coloured-tape [R=301,L,NE]
+RewriteRule ^product/bopp-brown-tape/?$ https://jaipurtissues.com/products.html#bopp-brown-tape [R=301,L,NE]
+RewriteRule ^product/printed-customized-tapes/?$ https://jaipurtissues.com/products.html#printed-customized-tapes [R=301,L,NE]
+RewriteRule ^product-category/tapes/?$ https://jaipurtissues.com/products.html [R=301,L,NE]
+RewriteRule ^my-account/?$ - [R=410,L]
+RewriteRule ^hello-world/?$ - [R=410,L]
+RewriteRule ^index\.html$ https://jaipurtissues.com/ [R=301,L,NE]
+RewriteCond %{HTTPS} !=on [OR]
+RewriteCond %{HTTP_HOST} !^jaipurtissues\.com$ [NC]
+RewriteRule ^ https://jaipurtissues.com%{REQUEST_URI} [R=301,L,NE]
+ErrorDocument 404 /404.html
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=()"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Content-Security-Policy "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'self'; form-action 'self' mailto: https:; img-src 'self' data: https://www.google.com https://maps.gstatic.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; font-src 'self' https://cdn.jsdelivr.net; script-src 'self' 'unsafe-inline'; connect-src 'self' https:; frame-src https://www.google.com; upgrade-insecure-requests"
+  Header always set Strict-Transport-Security "max-age=31536000"
+</IfModule>

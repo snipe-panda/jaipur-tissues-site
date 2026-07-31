@@ -1,0 +1,119 @@
+{
+  "canonicalHost": "https://jaipurtissues.com",
+  "rules": [
+    {
+      "from": "/catalogue/",
+      "to": "/catalogue.html",
+      "status": 301,
+      "reason": "Direct replacement"
+    },
+    {
+      "from": "/about-us/",
+      "to": "/about.html",
+      "status": 301,
+      "reason": "Direct replacement"
+    },
+    {
+      "from": "/career/",
+      "to": "/careers.html",
+      "status": 301,
+      "reason": "Direct replacement"
+    },
+    {
+      "from": "/our-products/",
+      "to": "/products.html",
+      "status": 301,
+      "reason": "Product hub replacement"
+    },
+    {
+      "from": "/contact-us/",
+      "to": "/contact.html",
+      "status": 301,
+      "reason": "Direct replacement"
+    },
+    {
+      "from": "/shop/",
+      "to": "/products.html",
+      "status": 301,
+      "reason": "Product hub replacement"
+    },
+    {
+      "from": "/product/floor-marking-tape/",
+      "to": "/floor-caution-tape.html",
+      "status": 301,
+      "reason": "Closest confirmed successor"
+    },
+    {
+      "from": "/product/bopp-transparent-tapes/",
+      "to": "/transparent-tape.html",
+      "status": 301,
+      "reason": "Direct product successor"
+    },
+    {
+      "from": "/product/masking-tape/",
+      "to": "/products.html#masking-tape",
+      "status": 301,
+      "reason": "Consolidated matching product section"
+    },
+    {
+      "from": "/product/double-side-tape/",
+      "to": "/products.html#double-side-tape",
+      "status": 301,
+      "reason": "Consolidated matching product section"
+    },
+    {
+      "from": "/product/tissue-tape/",
+      "to": "/products.html#tissue-tape",
+      "status": 301,
+      "reason": "Consolidated matching product section"
+    },
+    {
+      "from": "/product/foam-tape/",
+      "to": "/products.html#foam-tape",
+      "status": 301,
+      "reason": "Consolidated matching product section"
+    },
+    {
+      "from": "/product/jumbo-rolls/",
+      "to": "/products.html#jumbo-rolls",
+      "status": 301,
+      "reason": "Consolidated matching product section"
+    },
+    {
+      "from": "/product/coloured-tape/",
+      "to": "/products.html#coloured-tape",
+      "status": 301,
+      "reason": "Consolidated matching product section"
+    },
+    {
+      "from": "/product/bopp-brown-tape/",
+      "to": "/products.html#bopp-brown-tape",
+      "status": 301,
+      "reason": "Consolidated matching product section"
+    },
+    {
+      "from": "/product/printed-customized-tapes/",
+      "to": "/products.html#printed-customized-tapes",
+      "status": 301,
+      "reason": "Consolidated matching product section"
+    },
+    {
+      "from": "/product-category/tapes/",
+      "to": "/products.html",
+      "status": 301,
+      "reason": "Category hub replacement"
+    },
+    {
+      "from": "/my-account/",
+      "to": null,
+      "status": 410,
+      "reason": "Retired account function; no replacement"
+    },
+    {
+      "from": "/hello-world/",
+      "to": null,
+      "status": 410,
+      "reason": "Retired default post; no replacement"
+    }
+  ]
+}
