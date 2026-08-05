@@ -1,0 +1,514 @@
+{
+  "contract_mapping": {
+    "shot-aluminium-foil-tape-catalog-card-2x1": [
+      "assets/products/aluminium-foil-tape-card-480.webp",
+      "assets/products/aluminium-foil-tape-card-800.webp",
+      "assets/products/aluminium-foil-tape-card-1200.webp",
+      "assets/products/aluminium-foil-tape-card.jpg"
+    ],
+    "shot-aluminium-foil-tape-product-hero-4x3": [
+      "assets/products/aluminium-foil-tape-hero-640.webp",
+      "assets/products/aluminium-foil-tape-hero-960.webp",
+      "assets/products/aluminium-foil-tape-hero-1440.webp",
+      "assets/products/aluminium-foil-tape-hero.jpg"
+    ],
+    "shot-anti-skid-tape-catalog-card-01": [
+      "assets/products/anti-skid-tape-card-480.webp",
+      "assets/products/anti-skid-tape-card-800.webp",
+      "assets/products/anti-skid-tape-card-1200.webp",
+      "assets/products/anti-skid-tape-card.jpg"
+    ],
+    "shot-anti-skid-tape-product-hero-01": [
+      "assets/products/anti-skid-tape-hero-640.webp",
+      "assets/products/anti-skid-tape-hero-960.webp",
+      "assets/products/anti-skid-tape-hero-1440.webp",
+      "assets/products/anti-skid-tape-hero.jpg"
+    ],
+    "shot-anti-skid-tape-social-preview-1200x630": [
+      "assets/social/anti-skid-tape-og.jpg"
+    ],
+    "shot-cross-filament-tape-catalog-card-2x1": [
+      "assets/products/cross-filament-tape-card-480.webp",
+      "assets/products/cross-filament-tape-card-800.webp",
+      "assets/products/cross-filament-tape-card-1200.webp",
+      "assets/products/cross-filament-tape-card.jpg"
+    ],
+    "shot-cross-filament-tape-product-hero-001": [
+      "assets/products/cross-filament-tape-hero-640.webp",
+      "assets/products/cross-filament-tape-hero-960.webp",
+      "assets/products/cross-filament-tape-hero-1440.webp",
+      "assets/products/cross-filament-tape-hero.jpg"
+    ],
+    "shot-duct-tape-catalog-card-001": [
+      "assets/products/duct-tape-card-480.webp",
+      "assets/products/duct-tape-card-800.webp",
+      "assets/products/duct-tape-card-1200.webp",
+      "assets/products/duct-tape-card.jpg"
+    ],
+    "shot-duct-tape-product-hero-e6cab51af197": [
+      "assets/products/duct-tape-hero-640.webp",
+      "assets/products/duct-tape-hero-960.webp",
+      "assets/products/duct-tape-hero-1440.webp",
+      "assets/products/duct-tape-hero.jpg"
+    ],
+    "shot-duct-tape-social-preview-01": [
+      "assets/social/duct-tape-og.jpg"
+    ],
+    "shot-floor-caution-tape-catalog-card-01": [
+      "assets/products/floor-caution-tape-card-480.webp",
+      "assets/products/floor-caution-tape-card-800.webp",
+      "assets/products/floor-caution-tape-card-1200.webp",
+      "assets/products/floor-caution-tape-card.jpg"
+    ],
+    "shot-floor-caution-tape-product-hero-01": [
+      "assets/products/floor-caution-tape-hero-640.webp",
+      "assets/products/floor-caution-tape-hero-960.webp",
+      "assets/products/floor-caution-tape-hero-1440.webp",
+      "assets/products/floor-caution-tape-hero.jpg"
+    ],
+    "shot-floor-caution-tape-social-preview-1200x630": [
+      "assets/social/floor-caution-tape-og.jpg"
+    ],
+    "shot-req-52a4585cd2f0": [
+      "assets/social/site-default-og.jpg"
+    ],
+    "shot-social-preview-aluminium-foil-tape-1200x630": [
+      "assets/social/aluminium-foil-tape-og.jpg"
+    ],
+    "shot-social-preview-cross-filament-tape-1200x630": [
+      "assets/social/cross-filament-tape-og.jpg"
+    ],
+    "shot-transparent-tape-catalog-card-2x1-v1": [
+      "assets/products/transparent-tape-card-480.webp",
+      "assets/products/transparent-tape-card-800.webp",
+      "assets/products/transparent-tape-card-1200.webp",
+      "assets/products/transparent-tape-card.jpg"
+    ],
+    "shot-transparent-tape-product-hero-001": [
+      "assets/products/transparent-tape-hero-640.webp",
+      "assets/products/transparent-tape-hero-960.webp",
+      "assets/products/transparent-tape-hero-1440.webp",
+      "assets/products/transparent-tape-hero.jpg"
+    ],
+    "shot-transparent-tape-social-preview-1200x630": [
+      "assets/social/transparent-tape-og.jpg"
+    ]
+  },
+  "contracts": 19,
+  "files": [
+    {
+      "bytes": 13420,
+      "path": "/Users/apoorv/Claude/Projects/Website builder/site-v2/assets/products/aluminium-foil-tape-card-480.webp",
+      "sha256": "cc6d0997257f80c8e66e3abdf933a55db228413aece55f6a41631dfe66163975"
+    },
+    {
+      "bytes": 51500,
+      "path": "/Users/apoorv/Claude/Projects/Website builder/site-v2/assets/products/aluminium-foil-tape-card-800.webp",
+      "sha256": "882f41850b92b39bc9ab0638d7c89b8fe3f30b00e7fbcaa74b4c38a1f18ea444"
+    },
+    {
+      "bytes": 118988,
+      "path": "/Users/apoorv/Claude/Projects/Website builder/site-v2/assets/products/aluminium-foil-tape-card-1200.webp",
+      "sha256": "c8f78a969e3fc6813f85a015cdef7ef1dc337b3bb28ae0907e33d152f0ec4eb4"
+    },
+    {
+      "bytes": 162259,
+      "path": "/Users/apoorv/Claude/Projects/Website builder/site-v2/assets/products/aluminium-foil-tape-card.jpg",
+      "sha256": "d29c1b51a378fe87656899adeb108ea68a7eefd68360594411e5383746066b3f"
+    },
+    {
+      "bytes": 35742,
+      "path": "/Users/apoorv/Claude/Projects/Website builder/site-v2/assets/products/aluminium-foil-tape-hero-640.webp",
+      "sha256": "975a9e80f5d2d7b474cbca206d65a064798475fb1a4f17e072c17843d1fc64ca"
+    },
+    {
+      "bytes": 79876,
+      "path": "/Users/apoorv/Claude/Projects/Website builder/site-v2/assets/products/aluminium-foil-tape-hero-960.webp",
+      "sha256": "ea89c5b06ab6c8e71d38ece9a94a9c8311a38041af14544a4aa7851c36f91918"
+    },
+    {
+      "bytes": 164010,
+      "path": "/Users/apoorv/Claude/Projects/Website builder/site-v2/assets/products/aluminium-foil-tape-hero-1440.webp",
+      "sha256": "0e0c881f4c30dc3f704329d9d2d70f28290c4e14a88777065214d841ad9d96b1"
+    },
+    {
+      "bytes": 275376,
+      "path": "/Users/apoorv/Claude/Projects/Website builder/site-v2/assets/products/aluminium-foil-tape-hero.jpg",
+      "sha256": "9b8410fbeb79f160394e48e89467c8a04925876ce72688b61f4a6007f655380e"
+    },
+    {
+      "bytes": 12116,
+      "path": "/Users/apoorv/Claude/Projects/Website builder/site-v2/assets/products/anti-skid-tape-card-480.webp",
+      "sha256": "fde57755c4460bd70022f92592f5f2e3556f9814d13590538103a127f8d43199"
+    },
+    {
+      "bytes": 40594,
+      "path": "/Users/apoorv/Claude/Projects/Website builder/site-v2/assets/products/anti-skid-tape-card-800.webp",
+      "sha256": "63bb957b26603ea7f19a36b8cc455da065fb6459c3028d83c5b42d50f9ecdc09"
+    },
+    {
+      "bytes": 110228,
+      "path": "/Users/apoorv/Claude/Projects/Website builder/site-v2/assets/products/anti-skid-tape-card-1200.webp",
+      "sha256": "77df0bbae7b26c97aeb485174869126c43c170bc172c4422d459b023ab9cb47c"
+    },
+    {
+      "bytes": 165627,
+      "path": "/Users/apoorv/Claude/Projects/Website builder/site-v2/assets/products/anti-skid-tape-card.jpg",
+      "sha256": "965f0d762e68f9bc030f05b01e5b6805d8c4d136fe98d92cdf37277da2232697"
+    },
+    {
+      "bytes": 29660,
+      "path": "/Users/apoorv/Claude/Projects/Website builder/site-v2/assets/products/anti-skid-tape-hero-640.webp",
+      "sha256": "72fdaa8ba7f0997cab2d49b67307324b23fb6416361c95fd29e7c638488705c0"
+    },
+    {
+      "bytes": 82794,
+      "path": "/Users/apoorv/Claude/Projects/Website builder/site-v2/assets/products/anti-skid-tape-hero-960.webp",
+      "sha256": "e0c5d717a6b3f9d6b9fd4519a7b29d2c6f56145ab7877576644827b4d9f85fab"
+    },
+    {
+      "bytes": 220122,
+      "path": "/Users/apoorv/Claude/Projects/Website builder/site-v2/assets/products/anti-skid-tape-hero-1440.webp",
+      "sha256": "3194994e08feefd23ea6ab8d04da3c789c3e265c712f664103d8425f91f3577d"
+    },
+    {
+      "bytes": 345680,
+      "path": "/Users/apoorv/Claude/Projects/Website builder/site-v2/assets/products/anti-skid-tape-hero.jpg",
+      "sha256": "77875b727a9a77e47c7eb3af0bc69f3347ed793de9c900eaa94c9af20da15ccb"
+    },
+    {
+      "bytes": 169532,
+      "path": "/Users/apoorv/Claude/Projects/Website builder/site-v2/assets/social/anti-skid-tape-og.jpg",
+      "sha256": "3604b36e1da97f64b075dbb6261b3fcb5294ae44ca988470093453672dd7ae21"
+    },
+    {
+      "bytes": 2546,
+      "path": "/Users/apoorv/Claude/Projects/Website builder/site-v2/assets/products/cross-filament-tape-card-480.webp",
+      "sha256": "479f4a5eae0887bb8f03efeaaf08bd7d951e4129b5a2e5935695ea5717312322"
+    },
+    {
+      "bytes": 6878,
+      "path": "/Users/apoorv/Claude/Projects/Website builder/site-v2/assets/products/cross-filament-tape-card-800.webp",
+      "sha256": "4181d9133f451571f380f72b81476c24ebc322b2e04cff041a3a59f8deb7ed74"
+    },
+    {
+      "bytes": 15356,
+      "path": "/Users/apoorv/Claude/Projects/Website builder/site-v2/assets/products/cross-filament-tape-card-1200.webp",
+      "sha256": "65586cb9fe5374fd2f7a20ba483008a9a24e0db69e4bc5fb68898aabd770558c"
+    },
+    {
+      "bytes": 29249,
+      "path": "/Users/apoorv/Claude/Projects/Website builder/site-v2/assets/products/cross-filament-tape-card.jpg",
+      "sha256": "910dc0485926ab44bb9ecdff05f77f207119a1a6ebaa8dc3c2a6dd83b193023d"
+    },
+    {
+      "bytes": 14608,
+      "path": "/Users/apoorv/Claude/Projects/Website builder/site-v2/assets/products/cross-filament-tape-hero-640.webp",
+      "sha256": "9f757e5f5f9e37130e412e0bdc1055869ea238550f71057128d4bd6315f77a3d"
+    },
+    {
+      "bytes": 32360,
+      "path": "/Users/apoorv/Claude/Projects/Website builder/site-v2/assets/products/cross-filament-tape-hero-960.webp",
+      "sha256": "d36b755230eed118d1685cc5b1c7eac8680d5230b11a8fe908824e34dbd0a1fe"
+    },
+    {
+      "bytes": 70772,
+      "path": "/Users/apoorv/Claude/Projects/Website builder/site-v2/assets/products/cross-filament-tape-hero-1440.webp",
+      "sha256": "312a32de8dfb35d454f273e8bb646b7792e7c68e684580a3be5ed737f858c97d"
+    },
+    {
+      "bytes": 155437,
+      "path": "/Users/apoorv/Claude/Projects/Website builder/site-v2/assets/products/cross-filament-tape-hero.jpg",
+      "sha256": "33e2e5768959766a88ed6ad3f81b9c4b20be0abeb59453d3677df3b46a7d3d51"
+    },
+    {
+      "bytes": 12598,
+      "path": "/Users/apoorv/Claude/Projects/Website builder/site-v2/assets/products/duct-tape-card-480.webp",
+      "sha256": "e1bdccf97025c222fd9ff1c9bb59ea4e22f9ff342b36752fff0f7bc9e65f4496"
+    },
+    {
+      "bytes": 41828,
+      "path": "/Users/apoorv/Claude/Projects/Website builder/site-v2/assets/products/duct-tape-card-800.webp",
+      "sha256": "3aa3f2583c6341bdbbdd43b509d3066ddaae1d11f5796213d871f4d2ee2d114d"
+    },
+    {
+      "bytes": 82924,
+      "path": "/Users/apoorv/Claude/Projects/Website builder/site-v2/assets/products/duct-tape-card-1200.webp",
+      "sha256": "7915067b7e3018dae692905f8877817349eab0f2b24f6ac5a69bb232d9009650"
+    },
+    {
+      "bytes": 126415,
+      "path": "/Users/apoorv/Claude/Projects/Website builder/site-v2/assets/products/duct-tape-card.jpg",
+      "sha256": "754e6cc6df8eaad4bf7ca2908a2e5cf934cadb4e382ac016e5f2a83dab4cc56e"
+    },
+    {
+      "bytes": 26100,
+      "path": "/Users/apoorv/Claude/Projects/Website builder/site-v2/assets/products/duct-tape-hero-640.webp",
+      "sha256": "e586360efed5deb5db178d6c4f1d0ce0240813b57d885851db718bd5b454f8ec"
+    },
+    {
+      "bytes": 60910,
+      "path": "/Users/apoorv/Claude/Projects/Website builder/site-v2/assets/products/duct-tape-hero-960.webp",
+      "sha256": "71abb68be866a6d1cc402209328e2d922d7a73a27164715247ad583de07c8a7d"
+    },
+    {
+      "bytes": 115906,
+      "path": "/Users/apoorv/Claude/Projects/Website builder/site-v2/assets/products/duct-tape-hero-1440.webp",
+      "sha256": "3d714101e6bf3d6dd38d1038b068e33b2b74716590e4860c30c150f710d39aef"
+    },
+    {
+      "bytes": 194068,
+      "path": "/Users/apoorv/Claude/Projects/Website builder/site-v2/assets/products/duct-tape-hero.jpg",
+      "sha256": "261f68aadd3b3e8b5f3fd0313f5956b51a0d94b059fd0ba7df4ccc2e7ee6a051"
+    },
+    {
+      "bytes": 111552,
+      "path": "/Users/apoorv/Claude/Projects/Website builder/site-v2/assets/social/duct-tape-og.jpg",
+      "sha256": "4a66bf9583a39bd6ba7fd22abc2e34f7f57d17950e34c6339080f8b77108123a"
+    },
+    {
+      "bytes": 5134,
+      "path": "/Users/apoorv/Claude/Projects/Website builder/site-v2/assets/products/floor-caution-tape-card-480.webp",
+      "sha256": "2cbbfa05e435b06d7fece7871f46101c5dd55988f856ede70c575dbb09def9c6"
+    },
+    {
+      "bytes": 10218,
+      "path": "/Users/apoorv/Claude/Projects/Website builder/site-v2/assets/products/floor-caution-tape-card-800.webp",
+      "sha256": "d4c70d5859ecd5427c11df560e0bb9b806f4abe9af6909b539efad01da9913a4"
+    },
+    {
+      "bytes": 19252,
+      "path": "/Users/apoorv/Claude/Projects/Website builder/site-v2/assets/products/floor-caution-tape-card-1200.webp",
+      "sha256": "eb4182e7ee479778688463fc3417dcbbd867e50441b49475c9bcb7e6633977b2"
+    },
+    {
+      "bytes": 41457,
+      "path": "/Users/apoorv/Claude/Projects/Website builder/site-v2/assets/products/floor-caution-tape-card.jpg",
+      "sha256": "e646e629116ddb118a6e1ca42c4de6faa8430e674ceaee0836794e545b2e1a3c"
+    },
+    {
+      "bytes": 12998,
+      "path": "/Users/apoorv/Claude/Projects/Website builder/site-v2/assets/products/floor-caution-tape-hero-640.webp",
+      "sha256": "5122928bfef020ea96ed32efd6c73be5650976af2d7abb82ddd207d0ca002d85"
+    },
+    {
+      "bytes": 39556,
+      "path": "/Users/apoorv/Claude/Projects/Website builder/site-v2/assets/products/floor-caution-tape-hero-960.webp",
+      "sha256": "ca3fddb39d470a2f6f3492745b63c59315c1d9cecd94ad16b93b23485dbedc21"
+    },
+    {
+      "bytes": 94856,
+      "path": "/Users/apoorv/Claude/Projects/Website builder/site-v2/assets/products/floor-caution-tape-hero-1440.webp",
+      "sha256": "1c950b4da4df4c5a0e5da4162548cd48c342e457a6303cd1f3332a883f4d9339"
+    },
+    {
+      "bytes": 208991,
+      "path": "/Users/apoorv/Claude/Projects/Website builder/site-v2/assets/products/floor-caution-tape-hero.jpg",
+      "sha256": "b3a23c3118da8c84d8a3a1ccc5a6f2b99f32ea7e890e64aa26627b4c7de7a0ad"
+    },
+    {
+      "bytes": 111746,
+      "path": "/Users/apoorv/Claude/Projects/Website builder/site-v2/assets/social/floor-caution-tape-og.jpg",
+      "sha256": "6fcf07aac2416bcdc037a52610eadd5929f7b7bd2d0bf3a6e87957cb0f021d98"
+    },
+    {
+      "bytes": 34378,
+      "path": "/Users/apoorv/Claude/Projects/Website builder/site-v2/assets/social/site-default-og.jpg",
+      "sha256": "ce4cad1c7b049581054af87a7fb88ce6f717e83f67aff4783e26098de73e3996"
+    },
+    {
+      "bytes": 131208,
+      "path": "/Users/apoorv/Claude/Projects/Website builder/site-v2/assets/social/aluminium-foil-tape-og.jpg",
+      "sha256": "5220e42246805b5de17641791d83e0582030cd2cc2e7707623982c2d2f2deae8"
+    },
+    {
+      "bytes": 39075,
+      "path": "/Users/apoorv/Claude/Projects/Website builder/site-v2/assets/social/cross-filament-tape-og.jpg",
+      "sha256": "84c5e62cce35a4b7479345fada18cbdc7cf345999ab2dc4227fcf135582887f6"
+    },
+    {
+      "bytes": 2732,
+      "path": "/Users/apoorv/Claude/Projects/Website builder/site-v2/assets/products/transparent-tape-card-480.webp",
+      "sha256": "5625c5b5443093881492c15a222fa748e46c1d7539fedac14d45c2f511246c91"
+    },
+    {
+      "bytes": 6208,
+      "path": "/Users/apoorv/Claude/Projects/Website builder/site-v2/assets/products/transparent-tape-card-800.webp",
+      "sha256": "39ac8cab267012f29b02e9a9dc0fb3aafb80162a423bdfa2b4102007f6ac9a47"
+    },
+    {
+      "bytes": 12074,
+      "path": "/Users/apoorv/Claude/Projects/Website builder/site-v2/assets/products/transparent-tape-card-1200.webp",
+      "sha256": "5309a73cbff6d19ef47320683a1402c3df12357535af00fa7ebc0d889692b624"
+    },
+    {
+      "bytes": 32507,
+      "path": "/Users/apoorv/Claude/Projects/Website builder/site-v2/assets/products/transparent-tape-card.jpg",
+      "sha256": "fba814f73a72e397e138d7a505594294684622ff6190bfebc61d2cb4f3091402"
+    },
+    {
+      "bytes": 11808,
+      "path": "/Users/apoorv/Claude/Projects/Website builder/site-v2/assets/products/transparent-tape-hero-640.webp",
+      "sha256": "1d7ed96ac215b0312d06bfbb2417f3da5b08c417780cc1a592e6d924137c1628"
+    },
+    {
+      "bytes": 20722,
+      "path": "/Users/apoorv/Claude/Projects/Website builder/site-v2/assets/products/transparent-tape-hero-960.webp",
+      "sha256": "ba131ce309300880aff7a2678afd5515a1df66648db5fe150cd4fc9b4499bafb"
+    },
+    {
+      "bytes": 35570,
+      "path": "/Users/apoorv/Claude/Projects/Website builder/site-v2/assets/products/transparent-tape-hero-1440.webp",
+      "sha256": "f7a86450a8fda25fd20803f8bf4aa26caacfa5d3a8f7d4920f5c6905c4e057e5"
+    },
+    {
+      "bytes": 101522,
+      "path": "/Users/apoorv/Claude/Projects/Website builder/site-v2/assets/products/transparent-tape-hero.jpg",
+      "sha256": "243bfc5e05bae314038302edabeba3caf41b4cbbfd2b5eb23d3ff8f17a8a16d1"
+    },
+    {
+      "bytes": 77941,
+      "path": "/Users/apoorv/Claude/Projects/Website builder/site-v2/assets/social/transparent-tape-og.jpg",
+      "sha256": "f08145cbf590aa2f09ea52ed47c4cc53ca13a8c2092c4b95d2855d4be1d6f8e2"
+    }
+  ],
+  "installed_files": 55,
+  "project_id": "jaipur-go-live-v2",
+  "removed_files": [
+    "assets/products/aluminium-foil-tape-hero-1920.avif",
+    "assets/products/aluminium-foil-tape-hero-640.webp",
+    "assets/products/aluminium-foil-tape-800.webp",
+    "assets/products/aluminium-foil-tape-card-1200.avif",
+    "assets/products/aluminium-foil-tape-1200.webp",
+    "assets/products/aluminium-foil-tape-card-800.webp",
+    "assets/products/aluminium-foil-tape-card-1600.avif",
+    "assets/products/aluminium-foil-tape-card-480.avif",
+    "assets/products/aluminium-foil-tape-hero-960.avif",
+    "assets/products/aluminium-foil-tape-hero-1440.webp",
+    "assets/products/aluminium-foil-tape-card-480.webp",
+    "assets/products/aluminium-foil-tape-card-800.avif",
+    "assets/products/aluminium-foil-tape-card-1600.webp",
+    "assets/products/aluminium-foil-tape-hero-1440.avif",
+    "assets/products/aluminium-foil-tape-hero-960.webp",
+    "assets/products/aluminium-foil-tape-hero-640.avif",
+    "assets/products/aluminium-foil-tape.jpg",
+    "assets/products/aluminium-foil-tape-hero-1920.webp",
+    "assets/products/aluminium-foil-tape-card.jpg",
+    "assets/products/aluminium-foil-tape-card-1200.webp",
+    "assets/products/aluminium-foil-tape-hero.jpg",
+    "assets/products/aluminium-foil-tape-480.webp",
+    "assets/products/anti-skid-tape-card-1200.webp",
+    "assets/products/anti-skid-tape-card-480.webp",
+    "assets/products/anti-skid-tape-card-800.avif",
+    "assets/products/anti-skid-tape-hero-1920.webp",
+    "assets/products/anti-skid-tape-hero-960.webp",
+    "assets/products/anti-skid-tape-hero-640.avif",
+    "assets/products/anti-skid-tape-hero-1440.avif",
+    "assets/products/anti-skid-tape-800.webp",
+    "assets/products/anti-skid-tape-card-1600.webp",
+    "assets/products/anti-skid-tape-card.jpg",
+    "assets/products/anti-skid-tape-hero-640.webp",
+    "assets/products/anti-skid-tape.jpg",
+    "assets/products/anti-skid-tape-hero-1440.webp",
+    "assets/products/anti-skid-tape-hero.jpg",
+    "assets/products/anti-skid-tape-480.webp",
+    "assets/products/anti-skid-tape-card-1600.avif",
+    "assets/products/anti-skid-tape-1200.webp",
+    "assets/products/anti-skid-tape-card-800.webp",
+    "assets/products/anti-skid-tape-card-480.avif",
+    "assets/products/anti-skid-tape-card-1200.avif",
+    "assets/products/anti-skid-tape-hero-1920.avif",
+    "assets/products/anti-skid-tape-hero-960.avif",
+    "assets/products/cross-filament-tape-card-1200.avif",
+    "assets/products/cross-filament-tape-hero-640.webp",
+    "assets/products/cross-filament-tape-hero-1920.avif",
+    "assets/products/cross-filament-tape-hero-1440.webp",
+    "assets/products/cross-filament-tape-1200.webp",
+    "assets/products/cross-filament-tape-480.webp",
+    "assets/products/cross-filament-tape-hero-960.avif",
+    "assets/products/cross-filament-tape-hero.jpg",
+    "assets/products/cross-filament-tape-card-1600.avif",
+    "assets/products/cross-filament-tape.jpg",
+    "assets/products/cross-filament-tape-card-480.avif",
+    "assets/products/cross-filament-tape-card-800.webp",
+    "assets/products/cross-filament-tape-card.jpg",
+    "assets/products/cross-filament-tape-hero-1440.avif",
+    "assets/products/cross-filament-tape-hero-960.webp",
+    "assets/products/cross-filament-tape-800.webp",
+    "assets/products/cross-filament-tape-card-1600.webp",
+    "assets/products/cross-filament-tape-card-800.avif",
+    "assets/products/cross-filament-tape-card-480.webp",
+    "assets/products/cross-filament-tape-card-1200.webp",
+    "assets/products/cross-filament-tape-hero-640.avif",
+    "assets/products/cross-filament-tape-hero-1920.webp",
+    "assets/products/duct-tape-hero.jpg",
+    "assets/products/duct-tape-480.webp",
+    "assets/products/duct-tape-card-1200.webp",
+    "assets/products/duct-tape-hero-1920.webp",
+    "assets/products/duct-tape-card.jpg",
+    "assets/products/duct-tape.jpg",
+    "assets/products/duct-tape-hero-640.webp",
+    "assets/products/duct-tape-hero-960.avif",
+    "assets/products/duct-tape-hero-1440.avif",
+    "assets/products/duct-tape-card-800.webp",
+    "assets/products/duct-tape-card-480.avif",
+    "assets/products/duct-tape-card-1600.webp",
+    "assets/products/duct-tape-1200.webp",
+    "assets/products/duct-tape-hero-960.webp",
+    "assets/products/duct-tape-hero-1440.webp",
+    "assets/products/duct-tape-card-480.webp",
+    "assets/products/duct-tape-card-800.avif",
+    "assets/products/duct-tape-card-1600.avif",
+    "assets/products/duct-tape-card-1200.avif",
+    "assets/products/duct-tape-800.webp",
+    "assets/products/duct-tape-hero-1920.avif",
+    "assets/products/duct-tape-hero-640.avif",
+    "assets/products/floor-caution-tape-card-1600.webp",
+    "assets/products/floor-caution-tape-hero-1440.avif",
+    "assets/products/floor-caution-tape-hero-640.avif",
+    "assets/products/floor-caution-tape-800.webp",
+    "assets/products/floor-caution-tape-hero-1920.webp",
+    "assets/products/floor-caution-tape-hero-960.webp",
+    "assets/products/floor-caution-tape-1200.webp",
+    "assets/products/floor-caution-tape-card-480.webp",
+    "assets/products/floor-caution-tape-card-800.avif",
+    "assets/products/floor-caution-tape-card-1200.webp",
+    "assets/products/floor-caution-tape-hero-960.avif",
+    "assets/products/floor-caution-tape-hero-1920.avif",
+    "assets/products/floor-caution-tape.jpg",
+    "assets/products/floor-caution-tape-card-800.webp",
+    "assets/products/floor-caution-tape-card-480.avif",
+    "assets/products/floor-caution-tape-card-1200.avif",
+    "assets/products/floor-caution-tape-card-1600.avif",
+    "assets/products/floor-caution-tape-card.jpg",
+    "assets/products/floor-caution-tape-hero-640.webp",
+    "assets/products/floor-caution-tape-hero-1440.webp",
+    "assets/products/floor-caution-tape-480.webp",
+    "assets/products/floor-caution-tape-hero.jpg",
+    "assets/products/transparent-tape-hero-960.webp",
+    "assets/products/transparent-tape-hero-1920.avif",
+    "assets/products/transparent-tape-card-800.avif",
+    "assets/products/transparent-tape-card-1200.avif",
+    "assets/products/transparent-tape-card-480.webp",
+    "assets/products/transparent-tape-800.webp",
+    "assets/products/transparent-tape-card-1600.avif",
+    "assets/products/transparent-tape-hero-1440.webp",
+    "assets/products/transparent-tape-1200.webp",
+    "assets/products/transparent-tape-hero-640.avif",
+    "assets/products/transparent-tape-card-1600.webp",
+    "assets/products/transparent-tape-hero-1440.avif",
+    "assets/products/transparent-tape-hero-640.webp",
+    "assets/products/transparent-tape-clean.jpg",
+    "assets/products/transparent-tape-hero-960.avif",
+    "assets/products/transparent-tape-card.jpg",
+    "assets/products/transparent-tape-hero-1920.webp",
+    "assets/products/transparent-tape.jpg",
+    "assets/products/transparent-tape-card-480.avif",
+    "assets/products/transparent-tape-card-1200.webp",
+    "assets/products/transparent-tape-card-800.webp",
+    "assets/products/transparent-tape-hero.jpg",
+    "assets/products/transparent-tape-480.webp"
+  ],
+  "schema_version": 1,
+  "source_manifest": "/Users/apoorv/Claude/Projects/Website builder/product-image-studio/benchmarks/jaipur-heldout/runs/2026-08-04-go-live-v2/exports/manifest.json"
+}
