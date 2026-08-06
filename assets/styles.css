@@ -346,3 +346,5 @@ picture{display:contents}
   *,*::before,*::after{animation:none!important;transition:none!important}
   html{scroll-behavior:auto}
 }
+
+.prose-narrow{max-width:820px}
