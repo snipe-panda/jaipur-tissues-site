@@ -89,3 +89,129 @@
     });
   });
 })();
+
+/* Homepage product showcase.
+   It auto-advances, so WCAG 2.2 SC 2.2.2 (Pause, Stop, Hide) applies: an explicit
+   pause control, suspension while the visitor is hovering or has focus inside,
+   a stop when the tab is hidden, and no auto-advance at all under reduced motion. */
+(() => {
+  const root = document.querySelector("[data-showcase]");
+  if (!root) return;
+  const track = root.querySelector(".showcase-track");
+  const slides = Array.from(root.querySelectorAll(".showcase-slide"));
+  const dots = Array.from(root.querySelectorAll(".showcase-dot"));
+  const toggle = root.querySelector("[data-toggle]");
+  if (slides.length < 2) return;
+
+  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)");
+  const interval = Number(root.dataset.interval) || 5000;
+  let index = 0;
+  let timer = null;
+  let playing = false;
+  let suspended = 0;   // hover/focus suspensions; auto-advance only resumes at 0
+
+  const show = (next, moveFocus) => {
+    const previous = slides[index];
+    const hadFocus = previous && previous.contains(document.activeElement);
+    index = (next + slides.length) % slides.length;
+    slides.forEach((slide, i) => {
+      const on = i === index;
+      slide.classList.toggle("is-active", on);
+      if (on) {
+        slide.removeAttribute("aria-hidden");
+        slide.removeAttribute("inert");
+      } else {
+        slide.setAttribute("aria-hidden", "true");
+        slide.setAttribute("inert", "");
+      }
+    });
+    dots.forEach((dot, i) => {
+      dot.classList.toggle("is-active", i === index);
+      if (i === index) dot.setAttribute("aria-current", "true");
+      else dot.removeAttribute("aria-current");
+    });
+    // Keep focus with the reader rather than dropping it to <body>.
+    if (moveFocus && hadFocus) {
+      const link = slides[index].querySelector("a");
+      if (link) link.focus();
+    }
+  };
+
+  const stop = () => { window.clearInterval(timer); timer = null; };
+  const start = () => { stop(); if (playing && !suspended) timer = window.setInterval(() => show(index + 1), interval); };
+  const suspend = () => { suspended += 1; stop(); };
+  const release = () => { suspended = Math.max(0, suspended - 1); start(); };
+
+  const setPlaying = next => {
+    playing = next;
+    if (toggle) {
+      toggle.setAttribute("aria-label", playing ? "Pause the product slideshow" : "Play the product slideshow");
+      const icon = toggle.querySelector("i");
+      const label = toggle.querySelector("span");
+      if (icon) icon.className = playing ? "ti ti-player-pause" : "ti ti-player-play";
+      if (label) label.textContent = playing ? "Pause" : "Play";
+    }
+    // Announce slide changes only when the carousel is not rotating on its own.
+    if (track) track.setAttribute("aria-live", playing ? "off" : "polite");
+    if (playing) start(); else stop();
+  };
+
+  const prev = root.querySelector("[data-prev]");
+  const next = root.querySelector("[data-next]");
+  if (prev) prev.addEventListener("click", () => { show(index - 1); start(); });
+  if (next) next.addEventListener("click", () => { show(index + 1); start(); });
+  dots.forEach(dot => dot.addEventListener("click", () => { show(Number(dot.dataset.goto)); start(); }));
+  if (toggle) toggle.addEventListener("click", () => setPlaying(!playing));
+
+  root.addEventListener("mouseenter", suspend);
+  root.addEventListener("mouseleave", release);
+  root.addEventListener("focusin", () => { if (suspended === 0) suspend(); });
+  root.addEventListener("focusout", event => {
+    if (!root.contains(event.relatedTarget)) release();
+  });
+  document.addEventListener("visibilitychange", () => {
+    if (document.hidden) stop(); else start();
+  });
+  root.addEventListener("keydown", event => {
+    if (event.key === "ArrowLeft") { event.preventDefault(); show(index - 1, true); start(); }
+    if (event.key === "ArrowRight") { event.preventDefault(); show(index + 1, true); start(); }
+  });
+
+  // Do not start the timer in a prerendering document — the visitor would arrive
+  // mid-rotation without having interacted with anything.
+  if (document.prerendering) {
+    document.addEventListener("prerenderingchange", () => setPlaying(!reduce.matches), { once: true });
+  } else {
+    setPlaying(!reduce.matches);
+  }
+  // Respect a later switch *into* reduced motion; never override an explicit pause.
+  if (reduce.addEventListener) reduce.addEventListener("change", e => { if (e.matches) setPlaying(false); });
+})();
+
+/* Scroll reveal.
+   Progressive: the js-reveal class is only added when we are actually going to
+   animate, so with JS disabled or reduced motion requested every section is
+   visible from the start and nothing is trapped behind an observer. */
+(() => {
+  const motionOK = window.matchMedia("(prefers-reduced-motion: no-preference)");
+  if (!motionOK.matches || !("IntersectionObserver" in window)) return;
+  const targets = document.querySelectorAll("main > section");
+  if (!targets.length) return;
+  document.documentElement.classList.add("js-reveal");
+  targets.forEach(el => el.classList.add("reveal"));
+  const io = new IntersectionObserver((entries, obs) => {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add("is-in");
+      obs.unobserve(entry.target);
+    });
+  }, { rootMargin: "0px 0px -8% 0px", threshold: 0.04 });
+  targets.forEach(el => io.observe(el));
+  requestAnimationFrame(() => {
+    targets.forEach(el => {
+      if (el.getBoundingClientRect().top < window.innerHeight) el.classList.add("is-in");
+    });
+  });
+})();
+
+
